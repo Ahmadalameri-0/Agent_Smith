@@ -1,0 +1,8 @@
+*test/
+*moulinette/
+*.vscode/
+__pycache__/
+*.py[cod]
+*$py.class
+.mypy_cache/
+model_cache/
