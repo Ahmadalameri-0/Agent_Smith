@@ -20,5 +20,4 @@ This project builds the third kind: the loop, the sandbox, and the MCP tool laye
 
 - [MCP Server/Client](https://youtu.be/JkQsFL1bl7Y?si=bA5JGvI357X--Hym)
 
-- [Docker (REVIEW)](https://youtube.com/playlist?list=PLzhWJrmO-SPX3iJF3oJsF-CteW2vnL54O&si=MqpR3psQoUXucCzC)
-
+- [Docker (REVIEW)](https://youtube.com/playlist?list=PLzhWJrmO-SPX3iJF3oJsF-CteW2vnL54O&si=MqpR3psQoUXucCzC) and [Docker 2](https://youtube.com/playlist?list=PLFYZ2t2IEzy3CdJPqQib7t9vY5_BrOuq9&si=hCDxN9lTXNQVvMcG)

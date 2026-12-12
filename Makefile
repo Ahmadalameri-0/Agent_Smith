@@ -1,10 +1,11 @@
 GOINFRE := /goinfre/$(USER)
+TEST := $(GOINFRE)/agent_smith/test
 
 export	UV_PROJECT_ENVIRONMENT ?= $(GOINFRE)/Agent_Smith
 export	UV_CACHE_DIR ?= $(GOINFRE)/uv_cache
 export	UV_PYTHON_INSTALL_DIR ?= $(GOINFRE)/uv_python
 export	UV_LINK_MODE = copy
-
+export	Test := /$(GOINFRE)/agent_smith/test
 
 
 install:
