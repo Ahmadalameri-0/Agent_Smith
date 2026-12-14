@@ -6,4 +6,5 @@ __pycache__/
 *$py.class
 .mypy_cache/
 model_cache/
-.env
+*.env
+*.venv

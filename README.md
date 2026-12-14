@@ -1,5 +1,11 @@
 *This activity has been created as part of the 42 curriculum by abani-am*
 
+# System Architecture
+
+<p align="center">
+  <img src="./assets/architecture_pyramid.svg" alt="Agent Smith Pyramid Architecture" width="800"/>
+</p>
+
 ## Description
 **Agent Smith** is a from-scratch agentic framework that solves coding challenges autonomously. The agent reasons about a task, writes Python code, executes it in a secure sandbox, observes the result, and iterates until a solution is found. It is evaluated on two benchmarks: **MBPP** (algorithmic Python problems) and **SWE-bench** (real-world bug fixing in Dockerized repositories).
 

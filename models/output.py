@@ -73,8 +73,8 @@ class SolutionOutput(BaseModel):
         ..., description="Number of agent loop iterations used"
     )
     total_request: int = Field(
-        ..., description=
-        "Total number of LLM API requests made (including retries)"
+        ...,
+        description="Total number of LLM API requests made (including retries)"
     )
     total_input_tokens: int = Field(
         ..., description="Sum of input_tokens across all steps"
@@ -92,8 +92,8 @@ class SolutionOutput(BaseModel):
     )
     system_prompt: str = Field(
         default="",
-        description=
-        "Full system prompt sent to the LLM (for provenance checking)"
+        description="Full system prompt sent to the LLM "
+        "(for provenance checking)"
     )
     error: Optional[str] = Field(
         default=None,

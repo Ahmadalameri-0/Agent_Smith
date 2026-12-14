@@ -16,8 +16,8 @@ class SWEBenchTaskInput(BaseModel):
 
     instance_id: str = Field(
         ...,
-        description=
-        "SWE-bench instance identifier (e.g., 'sympy-__sympy-23534)"
+        description="SWE-bench instance identifier "
+        "(e.g., 'sympy-__sympy-23534)"
     )
     problem_statement: str = Field(
         ...,
