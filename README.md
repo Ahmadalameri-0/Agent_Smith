@@ -27,3 +27,11 @@ This project builds the third kind: the loop, the sandbox, and the MCP tool laye
 - [MCP Server/Client](https://youtu.be/JkQsFL1bl7Y?si=bA5JGvI357X--Hym)
 
 - [Docker (REVIEW)](https://youtube.com/playlist?list=PLzhWJrmO-SPX3iJF3oJsF-CteW2vnL54O&si=MqpR3psQoUXucCzC) and [Docker 2](https://youtube.com/playlist?list=PLFYZ2t2IEzy3CdJPqQib7t9vY5_BrOuq9&si=hCDxN9lTXNQVvMcG)
+
+---
+
+- [Python Sandbox](https://www.youtube.com/watch?v=cajWtVi_T0E)
+
+- [Create a Python Sandbox for Agents to Run Code](https://www.youtube.com/watch?v=bm6jegefGyY)
+
+- [Sandbox Escape](https://www.youtube.com/watch?v=fU4qethJYhU)
